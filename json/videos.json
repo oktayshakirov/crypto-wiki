@@ -2035,6 +2035,45 @@
           "text": "What are the sceptics right about? But their real point survives. Bitcoin pays you nothing while you hold it. No interest, no dividend, no rent. In 2018, Warren Buffett put it this way: the asset itself is creating nothing. So the only way to sell it for more is to find someone who'll pay more. That makes it speculation, like gold. It doesn't make it a Ponzi. And real Ponzi schemes do hide inside crypto. BitConnect was one. OneCoin took about four billion dollars, and never even had a blockchain. Someone in the middle holding the money? No. A promised return? No. Old investors paid with new money? No. Gains that need the next buyer? Yes. Nothing in this video is financial advice. So, is Ponzi the right word for Bitcoin, or just the easiest one?"
         }
       ]
+    },
+    {
+      "slug": "lost-wallet",
+      "id": "EzRXeGDLaJ8",
+      "kind": "long",
+      "title": "If You Lose Your Crypto Wallet, Where Do Your Coins Go?",
+      "description": "A lost device and a lost signing key have different consequences.",
+      "uploadDate": "2026-11-29T20:21:19Z",
+      "duration": "PT2M37S",
+      "seconds": 157,
+      "poster": "/images/videos/lost-wallet.webp",
+      "target": {
+        "type": "posts",
+        "slug": "how-to-store-crypto"
+      },
+      "alsoOn": [],
+      "placement": "auto",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "If You Lose Your Crypto Wallet, Where Do Your Coins Go?",
+          "text": "If you lose your crypto wallet, where do your coins go? Imagine a hardware wallet slipping out of your pocket on the train. That evening, you look up the Bitcoin address on a block explorer. There's the payment you received on Monday, exactly where you remember it. You can see it from any computer. Try to spend it, though, and one missing piece suddenly matters."
+        },
+        {
+          "start": 19,
+          "title": "What did you lose?",
+          "text": "What did you lose? When someone paid you on Monday, the network recorded a transaction. Part of that transaction says what it will take to spend the bitcoin you received. In a typical single-key wallet, the next payment needs a signature that matches your key. Your hardware wallet makes that signature when you approve the payment. Here on the screen, the device asks you to confirm the send. Without that confirmation and signature, there's nothing for the network to accept. Losing the device sends no message to Bitcoin. There's no payment to reverse, and nobody gets the coins just by finding your address."
+        },
+        {
+          "start": 54,
+          "title": "What do the words restore?",
+          "text": "What do the words restore? Back when you set up the wallet, it gave you a list of recovery words. Here's the odd part. Those words existed before Monday's payment. A paper backup could spend years in a drawer. It could never have recorded that payment. So how can a replacement wallet find it? On a compatible device, the words in their original order reproduce the secret that your wallet used to generate its keys. With the same account settings, the replacement derives the same addresses and checks their history. Monday's payment shows up without anyone sending it again. But if you set an extra passphrase, every character matters. With the right words and a different passphrase, you can open a different wallet that looks perfectly valid and empty. The old device's unlock code was a local lock. It can't stand in for those words or that extra passphrase on another device."
+        },
+        {
+          "start": 105,
+          "title": "Who can restore access?",
+          "text": "Who can restore access? Now suppose the drawer is empty too. If every usable copy of your key and its backup is gone, the public record can still show the funds. Showing a receipt proves the payment happened. It gives you no way to sign the next one. A wallet maker can't issue a fresh key that Bitcoin will accept for the old payment. That's also why a person offering to recover the wallet over chat should never receive your backup words. Someone with the complete backup can recreate your signing power. Lost your exchange login? The company holds the keys. It can verify your identity to restore account access. This is an explanation of wallet security, not financial advice. Back on the train, the missing device changed who could sign. The payment itself stayed put. Recovery depends on who still holds a working way to sign for it."
+        }
+      ]
     }
   ],
   "_fields": {
