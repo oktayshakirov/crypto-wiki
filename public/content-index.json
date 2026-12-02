@@ -87,6 +87,13 @@
     },
     {
       "type": "crypto-ogs",
+      "slug": "gary-gensler",
+      "title": "Gary Gensler",
+      "url": "https://www.thecrypto.wiki/crypto-ogs/gary-gensler",
+      "date": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "type": "crypto-ogs",
       "slug": "gavin-wood",
       "title": "Gavin Wood",
       "url": "https://www.thecrypto.wiki/crypto-ogs/gavin-wood",
@@ -521,6 +528,13 @@
     },
     {
       "type": "exchanges",
+      "slug": "variational",
+      "title": "Variational",
+      "url": "https://www.thecrypto.wiki/exchanges/variational",
+      "date": "2026-11-23T00:00:00.000Z"
+    },
+    {
+      "type": "exchanges",
       "slug": "whitebit",
       "title": "WhiteBIT",
       "url": "https://www.thecrypto.wiki/exchanges/whitebit",
@@ -672,6 +686,13 @@
       "title": "How AI Agents Pay With Crypto",
       "url": "https://www.thecrypto.wiki/posts/how-ai-agents-pay-with-crypto",
       "date": "2026-07-29T00:00:00.000Z"
+    },
+    {
+      "type": "posts",
+      "slug": "how-do-interest-rates-affect-crypto",
+      "title": "How Do Interest Rates Affect Crypto?",
+      "url": "https://www.thecrypto.wiki/posts/how-do-interest-rates-affect-crypto",
+      "date": "2026-12-01T00:00:00.000Z"
     },
     {
       "type": "posts",
@@ -1088,6 +1109,13 @@
     },
     {
       "type": "videos",
+      "slug": "bitcoin-ponzi",
+      "title": "Is Bitcoin a Ponzi Scheme? The Definition, Checked",
+      "url": "https://www.thecrypto.wiki/videos/bitcoin-ponzi",
+      "date": "2026-11-26T12:17:46.000Z"
+    },
+    {
+      "type": "videos",
       "slug": "bitcoin-price",
       "title": "What Determines the Price of Bitcoin? Explained Simply",
       "url": "https://www.thecrypto.wiki/videos/bitcoin-price",
@@ -1155,6 +1183,13 @@
       "title": "What Happened to Logan Paul's CryptoZoo? The Refund and the Ruling",
       "url": "https://www.thecrypto.wiki/videos/logan-paul-cryptozoo",
       "date": "2026-11-11T16:48:48.000Z"
+    },
+    {
+      "type": "videos",
+      "slug": "lost-wallet",
+      "title": "If You Lose Your Crypto Wallet, Where Do Your Coins Go?",
+      "url": "https://www.thecrypto.wiki/videos/lost-wallet",
+      "date": "2026-11-29T20:21:19.000Z"
     },
     {
       "type": "videos",
