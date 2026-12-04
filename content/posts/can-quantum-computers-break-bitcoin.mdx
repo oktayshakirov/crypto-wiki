@@ -1,0 +1,98 @@
+---
+title: "Can Quantum Computers Break Bitcoin?"
+description: "Can quantum computers break Bitcoin? Not today. Learn which coins are exposed, what the December 2026 NSA warning means and how to protect your own wallet."
+date: 2026-12-04
+image: "/images/posts/can-quantum-computers-break-bitcoin.jpg"
+categories: ["Bitcoin", "Security", "Technology"]
+crypto-ogs: ["Satoshi Nakamoto", "Brian Armstrong"]
+authors: ["Oktay Shakirov"]
+draft: false
+---
+
+## Can Quantum Computers Break Bitcoin?
+
+No publicly known quantum computer can break Bitcoin today. In theory, a large enough one could work out a private key from a public key that is visible on the blockchain, and then spend those coins. Roughly 6.26 million BTC sat behind visible public keys in October 2026, so developers are now working on a fix.
+
+The question became urgent on 2 December 2026, when US agencies called for a faster move to quantum-safe encryption. The next day **[Bitcoin](/posts/what-is-bitcoin)** fell as low as $50,800, its lowest price in more than two years. Yet the warning never mentioned Bitcoin.
+
+This guide explains what a quantum computer could and could not do, which coins are most exposed, and what you can do with your own wallet now.
+
+## How a Quantum Attack Would Work
+
+Every Bitcoin wallet has a private key, which signs transactions, and a public key, which lets the network check those signatures. Going from private to public is easy. Going backwards would take an ordinary computer longer than the age of the universe, as long as the underlying math holds up.
+
+A quantum computer could take a shortcut. In 1994 the mathematician Peter Shor described an algorithm that solves this exact kind of problem efficiently on a large, stable quantum machine. Think of a padlock anyone can look at: today nobody can make the key by studying the lock, but Shor's algorithm would be a way to do that.
+
+There are two ways to use it. The first is to target coins whose public key is already visible, which gives the attacker unlimited time. The second is to wait until you send a transaction, which reveals your public key, and crack it before the payment is confirmed. Bitcoin adds a block about every 10 minutes, so this attack needs a much faster machine.
+
+Mining is a different story. It relies on hashing, where quantum computers offer a far smaller advantage, so **[proof of work](/posts/what-is-proof-of-work)** is not considered the weak point. The signatures are.
+
+![Glowing processor core inside a glass chamber, an artistic picture of a quantum computer](/images/posts/quantum-computing.png)
+
+## How Close Are Quantum Computers?
+
+Not close yet, but the target keeps getting smaller. Quantum computers are measured in qubits, and today's qubits make frequent errors. A useful attack needs a very large number of them working together with error correction.
+
+A 2022 study estimated that breaking a Bitcoin key within an hour would take about 317 million physical qubits. In March 2026, researchers from Google, the Ethereum Foundation and Stanford cut that to fewer than 500,000, with an attack time measured in minutes. In October 2026 the quantum company Alice & Bob published an estimate of about 30,000 qubits, using a different hardware design and taking roughly 62 minutes.
+
+These are calculations, not working machines. For comparison, Google's Willow chip, announced in December 2024, has 105 qubits. Nobody can give you a reliable date for when the gap will close, so be wary of anyone who claims to know the exact year. Our broader guide to **[quantum computers and crypto](/posts/quantum-computers-and-crypto)** covers the technology beyond Bitcoin.
+
+<ArticleAd />
+
+## Which Bitcoin Is Most Exposed?
+
+Not all coins carry the same risk. Most modern addresses show only a hash of your public key, a kind of fingerprint that is practically impossible to reverse. The key itself stays hidden until you spend. Glassnode data from October 2026 put about 31% of all bitcoin in the exposed group, and it comes from two main sources:
+
+- **Reused addresses (about 4.33 million BTC):** once you spend from an address, its public key is public forever. Any coins left there, or sent there later, are exposed.
+- **Address types that show the key (about 1.94 million BTC):** this includes the earliest "pay-to-public-key" outputs and the newer Taproot addresses, which start with `bc1p`.
+
+The earliest group is the hardest to solve. More than 1.7 million BTC sits in pay-to-public-key outputs, including the roughly 1 million BTC widely attributed to **[Satoshi Nakamoto](/crypto-ogs/satoshi-nakamoto)**. If the owners have lost their keys, nobody can move those coins to safety.
+
+Two simple examples show the difference. Anna has received savings at one address for years and has spent from it twice, so her public key is visible and her balance is exposed. Ben's wallet gives him a new `bc1q` address for every payment, and he has never spent from the one that holds his savings. An attacker looking at the blockchain sees only a hash, with no public key to attack.
+
+## What the December 2026 Warning Really Said
+
+On 2 December 2026 the NSA, the cybersecurity agency CISA and the Office of the National Cyber Director said AI companies had reported discoveries affecting some cryptography in use today. They added that these advances do not present an "immediate and widespread threat". They named no company, no algorithm and no cryptocurrency.
+
+The debate started with a separate NSA checklist, which tells operators of national security systems to flag elliptic curves other than two larger ones, P-384 and P-521. Bitcoin's curve, secp256k1, is not one of those two. That led cryptographer Filippo Valsorda to suggest that common 256-bit curves may be weaker than thought, possibly even against ordinary computers. He did not mention Bitcoin's curve, and he was reading between the lines.
+
+On 3 December Justin Drake, an Ethereum Foundation researcher who co-wrote the Google study above, went further. He claimed that AI had found a better attack on elliptic curves that needs no quantum computer at all, and said Bitcoin's curve "can no longer be considered unconditionally safe". He also called his own figures "speculative best guesses" and told people not to panic. The details are not public, and no AI lab or government agency has confirmed the claim.
+
+Others are not convinced. Blockstream CEO Adam Back said the advisory showed nothing new, because the NSA already preferred a larger curve in guidance from 2022. Jonas Nick, who co-authored Bitcoin's Schnorr signature standard, called the evidence "very thin". Coinbase CEO **[Brian Armstrong](/crypto-ogs/brian-armstrong)** said he saw no immediate threat, but still declared a company "Code Red" to speed up its protections. As of 4 December 2026, nobody has publicly shown a practical attack on Bitcoin's signatures.
+
+<ArticleAd />
+
+The price drop was also about more than cryptography. More than $2 billion in leveraged crypto positions were closed within 24 hours, according to Coinglass, and each **[crypto liquidation](/posts/what-is-a-crypto-liquidation)** adds more selling to a falling market.
+
+## How Bitcoin Can Be Fixed
+
+Bitcoin's rules can change. The fix is to add new signatures that quantum computers are not known to break, then give people time to move their coins. On 3 December 2026, nine well-known Bitcoin developers called this their "top priority" and said they expect to publish concrete proposals by the end of January 2027. That is a date for proposals, not for a finished upgrade.
+
+Two drafts are already public, and neither is active. BIP-360 would add a new address type that keeps public keys hidden for coins at rest, although it would not protect a payment while it waits for confirmation. BIP-361 would retire the old signatures in stages. About three years after activation, you could no longer send coins to old address types, and about five years after activation, old signatures would be restricted, with a rescue route planned for some owners.
+
+That second idea is controversial, because coins that never move could become unspendable. Leaving them alone means a future attacker might take them. Blocking them means changing the rules for someone else's property. There is no central authority to decide, so the change needs broad agreement among miners, node operators, wallets and exchanges.
+
+Choosing the new signatures also takes care. On 30 November 2026 the AI company Anthropic published a theoretical quantum attack on lattice-based cryptography, one family of possible replacements. It said the work has no practical consequences for today's systems, but it shows why developers do not want to rush. Other networks face the same problem, including **[Ethereum](/posts/what-is-ethereum)**.
+
+![Three gold Bitcoin coins resting between the links of a heavy steel chain](/images/posts/bitcoin-locked.jpg)
+
+## What You Can Do Now
+
+You cannot make your wallet fully quantum-proof yet, because Bitcoin has no standard quantum-safe signature. You can reduce your exposure by keeping your public keys hidden. That helps against the quantum attack and the one Drake described, because both start from a visible public key.
+
+- **Stop reusing addresses:** let your wallet create a new one for every payment. Our guide to **[sending and receiving crypto safely](/posts/send-and-receive-crypto-safely)** shows how.
+- **Move long-term savings to a fresh address:** if you have already spent from an address that still holds coins, send the balance to a new `bc1q` address. Check the fee and try a small amount first.
+- **Keep your wallet updated:** a future upgrade will reach you through your wallet software or your **[hardware wallet](/posts/what-is-a-hardware-wallet)** firmware, so use a maintained product.
+- **Protect your backup:** you will need your **[seed phrase](/posts/what-is-a-seed-phrase)** to move coins later. Losing it is a far more likely way to lose bitcoin than a quantum attack.
+
+Be careful with anyone who contacts you about a "quantum-safe upgrade". There is no official quantum-safe upgrade to install today, and no real one will ever ask for your seed phrase. Fear is a favourite tool of scammers, as our guide to **[avoiding crypto scams](/posts/how-to-avoid-crypto-scams)** explains.
+
+If your coins are on an exchange, the exchange manages the keys and will have to handle the migration. You can ask its support team what it is planning.
+
+## Conclusion: A Real Risk, Not an Emergency
+
+No quantum computer known today can break Bitcoin, but the threat is real enough that its developers have made quantum-safe signatures their top priority. The estimates are shrinking, around 31% of coins have visible public keys, and a fix will take years to agree on and roll out.
+
+<ArticleAd />
+
+For now, use fresh addresses, protect your backup and ignore anyone selling a quick fix. Then watch for the developers' proposals, expected by the end of January 2027. If you want to review your whole setup, start with our guide on **[how to store crypto](/posts/how-to-store-crypto)** safely.
