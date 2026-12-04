@@ -409,6 +409,13 @@
     },
     {
       "type": "exchanges",
+      "slug": "etoro",
+      "title": "eToro",
+      "url": "https://www.thecrypto.wiki/exchanges/etoro",
+      "date": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "type": "exchanges",
       "slug": "gate",
       "title": "Gate",
       "url": "https://www.thecrypto.wiki/exchanges/gate",
@@ -581,6 +588,13 @@
       "title": "Best Crypto Books and Resources",
       "url": "https://www.thecrypto.wiki/posts/best-crypto-books-and-resources",
       "date": "2024-11-26T00:00:00.000Z"
+    },
+    {
+      "type": "posts",
+      "slug": "can-quantum-computers-break-bitcoin",
+      "title": "Can Quantum Computers Break Bitcoin?",
+      "url": "https://www.thecrypto.wiki/posts/can-quantum-computers-break-bitcoin",
+      "date": "2026-12-04T00:00:00.000Z"
     },
     {
       "type": "posts",
