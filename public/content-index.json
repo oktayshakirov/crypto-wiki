@@ -3,6 +3,13 @@
   "items": [
     {
       "type": "crypto-ogs",
+      "slug": "adam-back",
+      "title": "Adam Back",
+      "url": "https://www.thecrypto.wiki/crypto-ogs/adam-back",
+      "date": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "type": "crypto-ogs",
       "slug": "anatoly-yakovenko",
       "title": "Anatoly Yakovenko",
       "url": "https://www.thecrypto.wiki/crypto-ogs/anatoly-yakovenko",
@@ -903,6 +910,13 @@
       "title": "What Are Tokenized Stocks?",
       "url": "https://www.thecrypto.wiki/posts/what-are-tokenized-stocks",
       "date": "2026-09-30T00:00:00.000Z"
+    },
+    {
+      "type": "posts",
+      "slug": "what-causes-a-crypto-crash",
+      "title": "What Causes a Crypto Crash?",
+      "url": "https://www.thecrypto.wiki/posts/what-causes-a-crypto-crash",
+      "date": "2026-12-07T00:00:00.000Z"
     },
     {
       "type": "posts",

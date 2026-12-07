@@ -1,0 +1,111 @@
+---
+title: "Adam Back"
+meta_title: "Adam Back: Hashcash, Blockstream and the Satoshi Question"
+image: "/images/crypto-ogs/adam-back.jpg"
+description: "British cryptographer who invented Hashcash, co-founded Blockstream and denies being Satoshi Nakamoto."
+date: 2026-12-07
+order: 42
+authors: ["Oktay Shakirov"]
+quickFacts:
+  born: "July 1970"
+  birthplace: "London, England, United Kingdom"
+  nationality: "British"
+  education: "University of Exeter (PhD in computer science, 1995)"
+  knownFor: "Inventing Hashcash, the proof-of-work system cited in the Bitcoin whitepaper"
+  role: "Co-founder and CEO of Blockstream (CEO since October 2016)"
+  founded: "Blockstream (2014); Bitcoin Standard Treasury Company (announced July 2025)"
+  status: "Leading Blockstream; named as Satoshi Nakamoto by a New York Times investigation in April 2026, which he denies"
+faqs:
+  - question: "Who is Adam Back?"
+    answer: "Adam Back is a British cryptographer and cypherpunk, born in London in 1970, who invented the Hashcash proof-of-work system in 1997. Satoshi Nakamoto cited Hashcash in the Bitcoin whitepaper and emailed Back in August 2008, before Bitcoin launched. Back co-founded the Bitcoin infrastructure company Blockstream in 2014 and has been its CEO since October 2016."
+  - question: "Is Adam Back Satoshi Nakamoto?"
+    answer: "There is no proof that he is, and he denies it. A New York Times investigation by John Carreyrou, published on 8 April 2026, argued that Back is the most likely candidate, citing similarities in writing style, timing and technical interests. Back replied the same day on X that he is not Satoshi, attributing the overlaps to coincidence and shared work on the same research lists."
+  - question: "What is Hashcash?"
+    answer: "Hashcash is a proof-of-work scheme Adam Back proposed in 1997 to fight email spam and denial-of-service attacks. A sender has to spend a small amount of computing power to produce a stamp that anyone can verify cheaply. Bitcoin mining uses the same idea, and the Bitcoin whitepaper cites Back's 2002 Hashcash paper as a reference."
+  - question: "What does Blockstream do?"
+    answer: "Blockstream builds Bitcoin infrastructure, including the Liquid Network sidechain launched in 2018, the Blockstream Satellite service, the Jade hardware wallet, Lightning Network software and Bitcoin mining operations. It raised a 210 million dollar Series B in August 2021 at a reported 3.2 billion dollar valuation, and a 210 million dollar convertible note round led by Fulgur Ventures in October 2024."
+  - question: "What is Adam Back's view on quantum computing and Bitcoin?"
+    answer: "Back has argued that quantum computers able to break Bitcoin's signatures are likely decades away, but that Bitcoin should prepare now with optional quantum-resistant upgrades that holders opt into, rather than freezing vulnerable coins. Blockstream Research has worked on hash-based post-quantum signatures. During the December 2026 sell-off he said it was a mistake to read an NSA advisory as a new threat to Bitcoin."
+social:
+  twitter: "https://x.com/adam3us"
+  wikipedia: "https://en.wikipedia.org/wiki/Adam_Back"
+  website: "http://cypherspace.org/adam/"
+---
+
+## **Adam Back: The Cypherpunk Behind Hashcash and Blockstream**
+
+Adam Back is a British cryptographer who invented Hashcash, the proof-of-work system that **[Bitcoin](/posts/what-is-bitcoin)** mining is built on, and who co-founded and runs the Bitcoin infrastructure company Blockstream. He was one of the first people Satoshi Nakamoto ever contacted, and the Bitcoin whitepaper cites his work by name.
+
+That history has made him two things at once. To Bitcoin developers he is a founding figure of the cypherpunk movement that produced digital cash, and one of the most influential voices on how Bitcoin should change. To journalists and documentary makers he is the most persistent suspect in the search for Bitcoin's anonymous creator, a claim he has denied every time it has been made, most recently after a New York Times investigation in April 2026.
+
+> "I'm not satoshi" - Adam Back, on X, 8 April 2026
+
+## **Early Life and the Cypherpunks**
+
+Back was born in London in July 1970. He studied computer science at the University of Exeter, where he completed a PhD in distributed systems in 1995 with a thesis on parallelising general purpose programs. After his doctorate he worked as a consultant in applied cryptography, and later for companies including Zero-Knowledge Systems, a Montreal privacy firm.
+
+In the 1990s he was an active member of the cypherpunks mailing list, the community of programmers and activists who believed that strong cryptography could protect individual privacy from governments and corporations. At the time the United States classified strong encryption as a munition and restricted its export. Back became known for a famous protest against those rules: an implementation of the RSA encryption algorithm compressed into three lines of Perl, which he and others put in email signatures and printed on T-shirts. Wearing the shirt across a border was, in theory, exporting a weapon.
+
+<ArticleAd />
+
+## **Hashcash: Proof of Work Before Bitcoin**
+
+In 1997 Back proposed Hashcash, a scheme to make email spam and denial-of-service attacks expensive. The idea was simple. Before sending a message, a computer had to find a value whose hash met a difficulty target, which takes real computing effort to produce but only a moment to check. A legitimate sender spends a fraction of a second. A spammer sending millions of messages pays for every one of them. Back described the system formally in a 2002 paper, "Hashcash - A Denial of Service Counter-Measure".
+
+Hashcash never stopped spam, but it gave the cypherpunks a working tool for something they had been trying to build for years: a way to make digital tokens costly to create without a central issuer. **[Hal Finney](/crypto-ogs/hal-finney)** built on it in 2004 with Reusable Proofs of Work, and the same idea sits underneath **[proof of work](/posts/what-is-proof-of-work)** in Bitcoin, where miners compete to find a hash below a target and the winner adds the next block. Back's 1997 design is the direct ancestor of the process that secures the network today.
+
+![Infographic titled Proof of Work showing a transaction entering the mempool, miners guessing a nonce until they find a valid hash, and the new block being verified and added to the chain](/images/posts/proof-of-work.jpg)
+
+## **Satoshi's First Email**
+
+In August 2008, months before Bitcoin launched, Back received an email from someone calling themselves Satoshi Nakamoto. Satoshi said they were about to publish a paper that referenced Hashcash and asked how to cite it. Back pointed Satoshi to b-money, an earlier digital cash proposal by Wei Dai, and both b-money and Back's Hashcash paper appear in the references of the whitepaper published that October.
+
+Satoshi's design combined pieces the cypherpunks had been circling for a decade: Back's proof of work, Wei Dai's b-money and **[Nick Szabo](/crypto-ogs/nick-szabo)**'s bit gold, each of which had stalled on its own. The emails became public evidence much later, in the 2024 UK court case brought against Craig Wright, where Back's correspondence with **[Satoshi Nakamoto](/crypto-ogs/satoshi-nakamoto)** was used to show that Wright was not Bitcoin's creator.
+
+## **Blockstream and the Sidechain Vision**
+
+In 2014 Back co-founded Blockstream with a group of Bitcoin developers that included Austin Hill, Gregory Maxwell and Pieter Wuille. Its founding idea was published that October as a paper, "Enabling Blockchain Innovations with Pegged Sidechains", which Back co-wrote. It described how bitcoin could be moved onto separate chains with their own features and back again, so that new ideas could be tested without changing Bitcoin itself.
+
+Blockstream turned that idea into the Liquid Network, a federated sidechain launched in October 2018 for faster settlement and issued assets. The company also built Blockstream Satellite, launched in 2017 to broadcast the Bitcoin blockchain from space, Lightning Network software, the Green wallet and the Jade **[hardware wallet](/posts/what-is-a-hardware-wallet)**, alongside a mining and hosting business. Back became CEO on 3 October 2016.
+
+The company raised a 210 million dollar Series B in August 2021, led by Baillie Gifford and iFinex, the parent of **[Bitfinex](/exchanges/bitfinex)**, at a reported 3.2 billion dollar valuation. In October 2024 it raised another 210 million dollars through a convertible note round led by Fulgur Ventures to grow its **[layer 2](/posts/what-are-layer-2-blockchains)** products, expand mining and add to its bitcoin treasury.
+
+<ArticleAd />
+
+## **The Blocksize War**
+
+Between 2015 and 2017 Bitcoin went through its most bitter internal fight, over whether to raise the block size limit to fit more transactions. One camp wanted bigger blocks through a hard fork. Back was among the most prominent voices on the other side, arguing that large blocks would make running a node more expensive and push Bitcoin toward centralisation, and that capacity should come from upgrades such as Segregated Witness and from second layers like the Lightning Network.
+
+Because Blockstream employed several Bitcoin Core developers, big-block supporters accused the company of steering the protocol to sell its own products. **[Roger Ver](/crypto-ogs/roger-ver)** was among the loudest critics. Blockstream denied the charge. The fight ended in 2017: Bitcoin Cash split off as a big-block fork on 1 August 2017, and Segregated Witness activated on Bitcoin later that month. Back's side had won, and the episode cemented his reputation as one of the most influential and most divisive figures in Bitcoin.
+
+## **The Satoshi Question**
+
+Back's name has come up in the search for Satoshi Nakamoto for a decade. The Financial Times listed him as a candidate in 2016, and online investigators made the case again in 2020. In October 2024 the HBO documentary *Money Electric: The Bitcoin Mystery* treated him as a leading suspect before naming developer Peter Todd as its answer, a claim Todd also denied.
+
+The most serious case came on 8 April 2026, when The New York Times published an investigation by John Carreyrou, the reporter who exposed Theranos. It argued that Back was the strongest candidate yet, pointing to similar phrasing and spelling in his and Satoshi's writing, overlapping interests and timing, and the fact that Back began speaking publicly about Bitcoin only weeks after Satoshi went silent. Back denied it the same day. He said his own path from about 1992 onward led to Hashcash, that the overlaps were coincidence and similar phrases, and that he does not know who Satoshi is. Some early Bitcoiners publicly backed his denial, and no cryptographic proof has ever been produced. Why stylistic evidence falls short is explained in **[what it would take to prove someone is Satoshi Nakamoto](/posts/what-it-actually-takes-to-prove-someone-is-satoshi-nakamoto)**.
+
+![The title and abstract of the Bitcoin whitepaper, Bitcoin: A Peer-to-Peer Electronic Cash System, by Satoshi Nakamoto](/images/posts/bitcoin-whitepaper.png)
+
+## **Bitcoin Standard Treasury Company**
+
+In July 2025 Back moved into a new corner of the market. He became CEO of Bitcoin Standard Treasury Company (BSTR), a **[bitcoin treasury company](/posts/what-is-a-bitcoin-treasury-company)** that planned to list on Nasdaq through a merger with Cantor Equity Partners I, a SPAC sponsored by Cantor Fitzgerald. It launched with 30,021 BTC, around 25,000 of them contributed by founding shareholders including Back, and pitched itself as an active manager of bitcoin rather than a passive holder. That set it up as a rival to **[Michael Saylor](/crypto-ogs/michael-saylor)**'s Strategy.
+
+The listing did not happen on schedule. On 8 July 2026 the two companies said they would not close the merger on its original terms and postponed indefinitely the shareholder vote planned for 10 July, with the financing package to be renegotiated. The bitcoin holdings were reported as intact.
+
+## **Controversies**
+
+In February 2026 Back's name appeared in documents released by the US Department of Justice from the Jeffrey Epstein files. Back said Blockstream met Epstein during its 2014 seed-round fundraising, and that Epstein was a limited partner in a fund run by former MIT Media Lab director Joi Ito that held a minority stake in Blockstream. Back said the company has no financial links to Epstein or his estate and that the fund's stake had been divested. Reporting on the files did not allege wrongdoing by Back, but early Bitcoin developer Luke Dashjr publicly called on him to resign.
+
+<ArticleAd />
+
+## **The Quantum Debate**
+
+Back has become the leading voice of caution in Bitcoin's argument about quantum computing. In late 2025 he wrote that a quantum threat to Bitcoin was probably 20 to 40 years away. At Paris Blockchain Week in April 2026 he said Bitcoin should prepare anyway, through optional quantum-resistant upgrades that holders can migrate to, rather than proposals to freeze coins with exposed public keys. Blockstream Research has worked on hash-based post-quantum signatures and deployed them on Liquid.
+
+That stance was tested in the first week of December 2026, when a scare over AI-assisted attacks on encryption and a US National Security Agency post-quantum advisory triggered a sharp crypto sell-off. Back argued the advisory said nothing new about Bitcoin, calling it "a reading comprehension mistake" to link it to recent AI research. On 4 December 2026 investor Nic Carter blamed Back for Bitcoin's slow preparation, and the two traded insults on X. The question of whether **[quantum computers can break Bitcoin](/posts/can-quantum-computers-break-bitcoin)**, and how fast the network should move, is now one of the defining debates of Back's career.
+
+## **Legacy and Influence**
+
+Adam Back's place in crypto history is secure whatever the truth about Satoshi. Hashcash gave Bitcoin its core security mechanism, his correspondence with Satoshi is part of the documented record of Bitcoin's birth, and Blockstream has spent more than a decade building infrastructure around the protocol and employing some of its most important developers.
+
+He is also one of its most polarising figures. Critics see a gatekeeper who has held back changes to Bitcoin, from bigger blocks to faster quantum preparation. Supporters see a cypherpunk whose conservatism is exactly why Bitcoin still works. Either way, few people alive have shaped the world's largest cryptocurrency as directly as the man who invented the idea of making computers pay for their messages.
