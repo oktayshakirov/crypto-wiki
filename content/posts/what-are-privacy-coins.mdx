@@ -1,0 +1,116 @@
+---
+title: "What Are Privacy Coins?"
+description: "Privacy coins like Monero and Zcash hide who pays whom and how much. Learn how they work, why exchanges are delisting them and what EU rules change in 2027."
+date: 2026-12-15
+image: "/images/posts/what-are-privacy-coins.jpg"
+categories: ["Technology", "Regulation", "Security"]
+exchanges: ["KuCoin"]
+authors: ["Oktay Shakirov"]
+draft: false
+---
+
+## What Are Privacy Coins?
+
+Privacy coins are cryptocurrencies designed to hide transaction details that most blockchains make public, such as the sender, the recipient and the amount. The two largest are Monero, which hides this information in every transaction, and Zcash, which lets users choose between private and public transfers. The network can still check that each payment is valid, but outsiders cannot simply look it up.
+
+That surprises many people, because crypto is often described as anonymous. In reality, **[Bitcoin](/posts/what-is-bitcoin)** is closer to a bank statement published under a nickname. Your name is not on it, but every payment is visible forever, and anyone who connects your address to you can read your history.
+
+Privacy coins went from a niche to one of the most argued-over corners of crypto in 2026. Zcash got its first US spot ETF in August, while Monero lost two more exchanges in November. This guide explains how these coins work, how they differ, what the new rules say and which risks to weigh before you touch one.
+
+## Why Ordinary Crypto Is Not Private
+
+A public **[blockchain](/posts/what-is-blockchain)** works because everyone can verify everything. That openness is also its privacy problem. Wallet addresses are pseudonyms, and pseudonyms can be broken. The moment you withdraw coins from an exchange that has checked your ID, that company can tie your name to an address. Analysis firms then follow the trail from there.
+
+Imagine a freelancer who accepts payment in Bitcoin. A client sends the money, then pastes the address into a block explorer. Depending on how the freelancer manages their wallet, the client may now see the balance, earlier payments and roughly what other clients pay. Nobody hacked anything. The information was public all along.
+
+There is a second issue called fungibility, which means that every unit of money should be worth the same as any other. A coin with a visible history can be treated differently if it once passed through a theft. If an exchange freezes a deposit because of something a previous owner did, one coin is no longer equal to another. Privacy coins try to solve this by leaving no readable history to judge.
+
+<ArticleAd />
+
+## How Do Privacy Coins Work?
+
+Privacy coins have to solve a puzzle: how can a network confirm that nobody is cheating if it cannot see the payment? There are two main answers, hiding in a crowd and proving without showing.
+
+Monero started with the crowd. It combines three techniques:
+
+- **Ring signatures**: your real coin is mixed with 15 decoys taken from the blockchain, so an observer sees 16 possible sources and cannot tell which one was spent.
+- **Stealth addresses**: every payment goes to a fresh one-time address, so nobody can look up what your public address has received.
+- **Confidential amounts**: since 2017, the sums themselves have been hidden, while the network can still check that no coins were created from nothing.
+
+Zcash uses zero-knowledge proofs, specifically a type called zk-SNARKs. A zero-knowledge proof lets you convince someone that a statement is true without revealing why. Think of proving that you know a safe's combination by opening it behind a curtain: the open door is the proof, and the numbers stay secret. A shielded Zcash transaction proves that the sender owns the coins and that the amounts add up, without publishing either.
+
+Both networks also have view keys, which let a holder show their transactions to a chosen person such as an accountant or auditor. Private by default does not have to mean impossible to disclose. Both also rely on **[proof of work](/posts/what-is-proof-of-work)** mining, so they share that part of their design with Bitcoin.
+
+![A Brass Combination Lock On A Dark Leather Briefcase](/images/posts/security-combination-lock.jpg)
+
+## Monero vs Zcash: What Is the Difference?
+
+The key difference is choice. Monero gives every user the same privacy and no way to switch it off on the blockchain. Zcash has transparent addresses, which behave like Bitcoin addresses, and shielded addresses, which are private. Dash, an older coin often placed in the same group, only offers an optional mixing feature and is far weaker on privacy than the other two.
+
+| | Monero (XMR) | Zcash (ZEC) | Dash (DASH) |
+| --- | --- | --- | --- |
+| Launched | April 2014 | October 2016 | January 2014 |
+| Privacy | Always on | Optional | Optional mixing |
+| Main method | Ring signatures, stealth addresses | Zero-knowledge proofs | CoinJoin-style mixing |
+| Supply | No hard cap | 21 million | About 18.9 million |
+| Market value, 15 December 2026 | About $6.6 billion | About $10.8 billion | About $0.34 billion |
+
+*Market values from CoinGecko, 15 December 2026.*
+
+Each approach has a cost. Optional privacy gives Zcash a smaller crowd to hide in, because coins sitting in transparent addresses add nothing to the shielded pool. Mandatory privacy gives Monero a bigger crowd, but it also makes the coin much harder for regulated companies to support.
+
+Both projects are still changing. Monero developers are testing an upgrade called FCMP++, which would replace the ring of 16 with a proof covering every eligible output on the chain, more than 150 million of them. As of late November 2026 it was still on test networks with no confirmed launch date.
+
+<ArticleAd />
+
+## Why Privacy Coins Are Back in the Spotlight
+
+After years in the background, privacy coins had a dramatic 2026. Monero reached a record of almost $798 on 14 January 2026. Grayscale's Zcash fund then began trading on NYSE Arca on 25 August 2026 as the first US spot Zcash ETF, putting a privacy coin next to the **[crypto ETFs](/posts/crypto-etfs-explained)** that many investors already knew. Zcash climbed to about $1,653 on 26 September, up from $524 on 1 January.
+
+The fall was just as steep. By 15 December 2026, Zcash traded near $630 and Monero near $353, both less than half of their highs for the year. Assets in the Grayscale fund dropped from $1 billion on 24 September to $406 million on 25 November. Swings like these are extreme even by the usual standards of **[crypto volatility](/posts/crypto-volatility)**.
+
+Interest has not disappeared, though. In its 2027 outlook, published in December 2026, Grayscale picked Zcash to represent privacy as an investment theme. Keep in mind that Grayscale earns fees from its Zcash fund, so it is not a neutral voice. The broader argument is that better AI tools make it easier to connect public addresses with real people, which makes financial privacy more valuable.
+
+## Are Privacy Coins Legal?
+
+In most countries, owning a privacy coin is legal. What is being restricted is how regulated companies can handle them, and that distinction matters a lot.
+
+In the European Union, the Anti-Money Laundering Regulation applies from 10 July 2027. Article 79 prohibits banks and crypto-asset service providers from keeping anonymous accounts, or accounts that allow transactions to be anonymised, "including through anonymity-enhancing coins". The law defines those coins as having built-in features that hide transfer information "either systematically or optionally", so optional privacy like that of Zcash may be covered too. The regulation also says the ban does not apply to providers of self-hosted wallets that have no control over their users' funds. These rules are separate from **[MiCA](/posts/what-is-mica)**, the EU's main crypto law.
+
+Other places moved earlier. Japan pressed exchanges to drop anonymous coins in 2018. In Dubai's financial free zone, the DIFC, licensed firms have been barred from offering privacy tokens since January 2026, although individuals can still hold them in their own wallets.
+
+Laws change and differ by country, so check the rules where you live. Privacy also does not cancel your tax duties. If you sell at a profit, the same **[crypto tax rules](/posts/understanding-crypto-taxes)** generally apply as for any other coin.
+
+![A Black And Gold Judge's Gavel Resting On A Dark Desk Beside Two Binders](/images/posts/regulators.jpg)
+
+## Why Exchanges Are Delisting Monero
+
+Exchanges have to monitor where money comes from, and Monero is built so that they cannot. For many **[crypto exchanges](/posts/understanding-crypto-exchanges)**, dropping the coin is simpler than defending it to a regulator.
+
+Binance removed Monero in February 2024, and Kraken ended support in the European Economic Area later that year. Analytics firm TRM Labs counted 73 exchanges that delisted it in 2025 alone. MEXC suspended Monero trading in November 2026, and **[KuCoin](/exchanges/kucoin)** followed on 30 November, with withdrawals due to close on 31 December 2026. If you still hold XMR there, that date matters.
+
+Regulators have real reasons for concern. Monero has been used on darknet markets, by ransomware gangs and for money laundering, and hidden trails are attractive to the kind of groups described in **[how North Korea steals crypto](/posts/how-does-north-korea-steal-crypto)**. Supporters answer that cash has the same property, and that ordinary people have good reasons for privacy: a shop that does not want rivals reading its sales, or a holder who does not want strangers to know what they own.
+
+Delisting does not shut down a network. Monero keeps producing blocks, and people can still trade it directly or through decentralized services. But fewer venues usually means thinner trading, wider price gaps and a harder exit when you want to sell.
+
+<ArticleAd />
+
+## The Risks to Understand First
+
+Privacy creates a problem that transparent coins do not have: flaws are harder to see. On 29 May 2026, a researcher found a bug in Orchard, then the newest shielded pool of Zcash. It had been there since May 2022 and could have allowed someone to create counterfeit ZEC without being noticed. It was patched by an emergency upgrade on 3 June 2026, and ZEC lost more than 40 percent of its value around the disclosure.
+
+No evidence of abuse was found, but because the pool is private, nobody can prove for certain that it never happened. Zcash responded with a replacement pool called Ironwood, activated on 28 July 2026. A public checkpoint now prevents more coins from leaving the old pool than ever entered it.
+
+Monero has had its own scare. In August 2025, a mining project called Qubic gathered enough computing power to rewrite six blocks of Monero's history. Qubic claimed majority control of the network, but independent analysts disputed that.
+
+Your own behavior is a risk as well. Suppose someone buys ZEC on an exchange, moves it to a shielded address and minutes later sends the same amount to a transparent one. The middle step is hidden, but the matching amounts and timing can give the link away. Privacy technology works best when people understand what it does not cover.
+
+Finally, be careful with scams. As trading moves away from large platforms, fake wallets and swap sites fill the gap. Download wallets only from official project pages, and read our guide on **[avoiding crypto scams](/posts/how-to-avoid-crypto-scams)** before using a service you do not know.
+
+## Conclusion: Privacy Is a Feature With a Price
+
+Privacy coins answer a fair question: should everyone be able to see what you earn, own and spend? Monero answers with privacy for all, all the time. Zcash answers with strong cryptography and a choice. Both work without trusting a bank, and both pay for it with tougher regulation, fewer places to trade and risks that are harder to spot from outside.
+
+<ArticleAd />
+
+If you are curious, start by learning rather than buying. Check the rules in your country, look up which platforms still support the coin and confirm that you can withdraw it to your own wallet, using the steps in **[how to store crypto safely](/posts/how-to-store-crypto)**. The July 2027 deadline in Europe is close enough that where you can sell matters as much as where you can buy.
