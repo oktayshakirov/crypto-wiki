@@ -2074,6 +2074,45 @@
           "text": "Who can restore access? Now suppose the drawer is empty too. If every usable copy of your key and its backup is gone, the public record can still show the funds. Showing a receipt proves the payment happened. It gives you no way to sign the next one. A wallet maker can't issue a fresh key that Bitcoin will accept for the old payment. That's also why a person offering to recover the wallet over chat should never receive your backup words. Someone with the complete backup can recreate your signing power. Lost your exchange login? The company holds the keys. It can verify your identity to restore account access. This is an explanation of wallet security, not financial advice. Back on the train, the missing device changed who could sign. The payment itself stayed put. Recovery depends on who still holds a working way to sign for it."
         }
       ]
+    },
+    {
+      "slug": "ai-break-bitcoin",
+      "id": "Ui9BimDKbKQ",
+      "kind": "long",
+      "title": "Did AI Just Break Bitcoin? What the NSA Warning Really Said",
+      "description": "On 3 December a well-known researcher claimed AI had found a better attack on the math that guards every bitcoin. Nobody has shown it working. What the US agencies' warning actually said, what any attack would need, and whether your own coins have it.",
+      "uploadDate": "2026-12-18T20:20:02Z",
+      "duration": "PT2M58S",
+      "seconds": 178,
+      "poster": "/images/videos/ai-break-bitcoin.webp",
+      "target": {
+        "type": "posts",
+        "slug": "can-quantum-computers-break-bitcoin"
+      },
+      "alsoOn": [],
+      "placement": "auto",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Did AI just break Bitcoin?",
+          "text": "On December third, a researcher claimed AI had found a better attack on Bitcoin's math. But nobody has shown it working. A day earlier, three US agencies warned that AI had found something in today's encryption. So check three things: what the warning said, what an attack needs, and whether your coins have it."
+        },
+        {
+          "start": 19,
+          "title": "What did the warning actually say?",
+          "text": "What did the warning actually say? The agencies said AI companies reported discoveries affecting some cryptography in use today. But also that they are not an immediate and widespread threat. They named no company, no algorithm, and no cryptocurrency. Then Ethereum Foundation researcher Justin Drake wrote that Bitcoin's curve can no longer be considered unconditionally safe. He also called his numbers speculative, and said not to panic. A co-author of Bitcoin's signature standard called the evidence very thin. And nobody has publicly shown a working attack."
+        },
+        {
+          "start": 59,
+          "title": "What would an attack need?",
+          "text": "What would an attack need? Every wallet has a private key, a secret number that signs payments. From it comes a public key that anyone can check, and that step is easy. Going back would take an ordinary computer longer than the age of the universe. In 1994, Peter Shor showed a big enough quantum computer could take that shortcut. In 2022, one key was estimated to need three hundred and seventeen million qubits. In March 2026, under half a million. By October, about thirty thousand. These are estimates, not machines. Google's newest chip has a hundred and five. Quantum or AI, every attack starts from the same thing: a public key it can see."
+        },
+        {
+          "start": 105,
+          "title": "Is your bitcoin exposed?",
+          "text": "Is your bitcoin exposed? Most addresses don't show the key, only a fingerprint of it, until you spend. Here's every bitcoin, per Glassnode. About four point three million sit on reused addresses, where a past spend showed the key. Nearly two million more use types that show it by design. That's thirty-one percent, all an attacker could aim at. This coin from 2009 is widely linked to Satoshi Nakamoto. Its public key has been on show ever since, and it has never moved. Developers call a fix their top priority, with proposals due by the end of January. Until then, use a new address for every payment, move savings off any address you've spent from, and keep your wallet updated. There is no quantum-safe upgrade to install today. Anyone selling one wants your seed phrase. Did AI break Bitcoin? Not shown. Did the warning name Bitcoin? No. Do some coins show their key? Yes. Can you hide yours? Yes. Nothing in this video is financial advice. So nobody has picked the lock. Is your key one of the ones on show?"
+        }
+      ]
     }
   ],
   "_fields": {
