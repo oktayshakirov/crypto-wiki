@@ -514,6 +514,13 @@
     },
     {
       "type": "exchanges",
+      "slug": "polymarket",
+      "title": "Polymarket",
+      "url": "https://www.thecrypto.wiki/exchanges/polymarket",
+      "date": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "type": "exchanges",
       "slug": "robinhood-crypto",
       "title": "Robinhood Crypto",
       "url": "https://www.thecrypto.wiki/exchanges/robinhood-crypto",
