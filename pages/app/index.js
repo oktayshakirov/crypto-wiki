@@ -8,10 +8,7 @@ import {
   FaBitcoin,
   FaUsers,
   FaTools,
-  FaUser,
-  FaQuoteLeft,
   FaChevronDown,
-  FaStar,
   FaWifi,
   FaMobile,
   FaThLarge,
@@ -62,16 +59,15 @@ const FEATURES = [
   {
     icon: <FaBookReader className="text-4xl text-primary" />,
     title: "Educational Content",
-    description:
-      "Access comprehensive expert-curated guides and tutorials for all skill levels.",
+    description: "Plain-language guides and tutorials for all skill levels.",
     highlight: "100+ Articles",
   },
   {
     icon: <FaShieldAlt className="text-4xl text-primary" />,
     title: "Smart Security",
     description:
-      "Make confident decisions with our verified exchange reviews and security insights.",
-    highlight: "Trusted",
+      "Exchange reviews covering fees, regulation and security history.",
+    highlight: "35+ Exchanges",
   },
   {
     icon: <FaBitcoin className="text-4xl text-primary" />,
@@ -191,30 +187,6 @@ const ADVANCED_TOOLS = [
   },
 ];
 
-const REVIEWS = [
-  {
-    name: "Alex Jones",
-    location: "New York, USA",
-    rating: 5,
-    text: "The educational content on Crypto Wiki is incredibly easy to understand. The real-time market data and analysis tools help me make more informed investment decisions.",
-    date: "2 weeks ago",
-  },
-  {
-    name: "Sarah Woods",
-    location: "Singapore",
-    rating: 5,
-    text: "The app's interface is beautifully designed and intuitive to navigate. The exchange reviews and security features help me make safe and confident trading decisions.",
-    date: "1 month ago",
-  },
-  {
-    name: "Falco Lang",
-    location: "Berlin, DE",
-    rating: 5,
-    text: "As someone new to cryptocurrency, this app provides clear and practical guidance. The educational resources and trading insights have made my learning journey smooth.",
-    date: "3 months ago",
-  },
-];
-
 const App = () => {
   return (
     <Base
@@ -231,7 +203,7 @@ const App = () => {
             CRYPTO WIKI APP
           </h1>
           <p className="mx-auto max-w-2xl text-lg md:text-xl">
-            Your personalized companion for navigating the crypto universe
+            Guides, exchange reviews, a portfolio tracker and widgets in one app
           </p>
         </div>
 
@@ -247,30 +219,17 @@ const App = () => {
 
         <div className="mb-16 rounded-2xl bg-gradient-to-b from-black/20 to-transparent p-6 text-center md:p-12">
           <h2 className="mb-6 text-2xl font-bold md:text-3xl">
-            Transform Your Crypto Journey
+            What the App Does
           </h2>
           <p className="mx-auto mb-8 max-w-3xl text-lg leading-relaxed">
-            Master the crypto universe with Crypto Wiki - your trusted companion
-            for learning, investing, and connecting with visionaries who are
-            reshaping the future of finance.
+            Learn how crypto works, look up an exchange before you sign up,
+            track your portfolio and check the market from your home screen.
           </p>
 
-          <div className="mb-8 flex items-center justify-center gap-4">
-            <div className="flex items-center">
-              <FaStar className="mr-2 text-yellow-400" />
-              <span className="font-bold">4.9/5</span>
-            </div>
-            <span className="text-gray-400">|</span>
-            <span className="text-gray-400">Available Worldwide</span>
-          </div>
-
-          <div className="mx-auto max-w-2xl rounded-lg border border-white/10 bg-white/5 p-4">
-            <p className="flex items-center justify-center gap-2 text-base font-medium md:text-lg">
-              <FaQuoteLeft className="text-sm opacity-50" />
-              <span>
-                Rated <strong>5 stars</strong> by thousands of users worldwide
-              </span>
-            </p>
+          <div className="flex items-center justify-center gap-4 text-gray-400">
+            <span>Free to download</span>
+            <span aria-hidden="true">|</span>
+            <span>iOS and Android</span>
           </div>
         </div>
 
@@ -299,7 +258,7 @@ const App = () => {
         </div>
 
         <div className="my-20 rounded-2xl bg-gradient-to-b from-black/20 to-transparent p-12">
-          <SectionTitle subtitle="Everything you need to master the crypto universe">
+          <SectionTitle subtitle="What you will find in the app">
             Key Features
           </SectionTitle>
 
@@ -416,65 +375,11 @@ const App = () => {
           </div>
         </div>
 
-        <div className="rounded-2xl bg-gradient-to-b from-black/20 to-transparent px-4 py-12 md:p-12">
-          <SectionTitle subtitle="Join thousands of successful crypto enthusiasts who trust our platform">
-            What Our Users Say
-          </SectionTitle>
-
-          <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {REVIEWS.map((review) => (
-              <div
-                key={review.name}
-                className="flex h-full flex-col rounded-2xl border border-white/10 bg-[#1a1a1a] p-4 backdrop-blur-lg"
-              >
-                <div className="mb-3 flex items-center">
-                  <div className="mr-3 flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-r from-primary/40 to-primary/20 text-primary shadow-lg">
-                    <FaUser size={18} />
-                  </div>
-                  <div>
-                    <h4 className="text-sm font-bold">{review.name}</h4>
-                    <p className="text-xs text-gray-400">{review.location}</p>
-                  </div>
-                </div>
-
-                <div className="mb-3 flex-1">
-                  <p className="text-sm leading-relaxed text-gray-300">
-                    {review.text}
-                  </p>
-                </div>
-
-                <div className="flex items-center justify-between">
-                  <div className="flex text-yellow-400">
-                    {[...Array(review.rating)].map((_, i) => (
-                      <FaStar key={i} size={12} />
-                    ))}
-                  </div>
-                  <p className="text-xs text-gray-400">{review.date}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          <div className="mt-8 text-center">
-            <div className="mb-2 flex items-center justify-center gap-2 text-2xl text-primary">
-              <FaStar />
-              <span>4.9 out of 5 stars</span>
-            </div>
-            <p className="text-gray-400">
-              Based on 1,000+ reviews from App Store and Google Play
-            </p>
-          </div>
-        </div>
-
         <div className="relative rounded-2xl bg-gradient-to-b from-black/20 to-transparent p-12 text-center">
           <h2 className="mb-4 text-3xl font-bold">
             Ready to Start Your Crypto Journey?
           </h2>
-          <p className="mb-8 text-lg">
-            Download Crypto Wiki today and join thousands of successful crypto
-            enthusiasts who trust our platform for their crypto education and
-            investment decisions.
-          </p>
+          <p className="mb-8 text-lg">Free to download on iOS and Android.</p>
           <FaChevronDown className="mx-auto mb-8 animate-bounce text-2xl text-primary" />
 
           <AppStoreBadges />

@@ -24,7 +24,7 @@ const AuthorPagination = ({
   const { frontmatter, content } = authorIndex;
   const { title } = frontmatter;
   const metaTitle = paginatedTitle(
-    "Meet the Crypto Wiki Authors | Expert Writers & Analysts",
+    "Who Writes Crypto Wiki | Author Profile",
     currentPage
   );
 
@@ -34,7 +34,7 @@ const AuthorPagination = ({
       title={metaTitle}
       meta_title={metaTitle}
       description={paginatedDescription(
-        "Discover the expert contributors behind Crypto Wiki. Learn about their insights, articles, and analysis that keep you informed on the latest crypto trends and developments.",
+        "Meet Oktay Shakirov, the founder of Crypto Wiki, and read how the guides, exchange reviews and tools on the site are researched, checked and corrected.",
         currentPage
       )}
       image="/images/meta-image.png"

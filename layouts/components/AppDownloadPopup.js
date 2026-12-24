@@ -5,7 +5,6 @@ import { useRouter } from "next/router";
 import {
   FaTimes,
   FaMobile,
-  FaStar,
   FaShieldAlt,
   FaThLarge,
   FaBell,
@@ -232,17 +231,6 @@ const AppDownloadPopup = () => {
                 <p id="popup-description" className="text-sm text-gray-400">
                   Exclusive features not on the website
                 </p>
-                <div
-                  className="mt-1 flex items-center gap-2"
-                  aria-label="4.9 out of 5 stars rating"
-                >
-                  <div className="flex text-yellow-400" aria-hidden="true">
-                    {[...Array(5)].map((_, i) => (
-                      <FaStar key={i} size={12} />
-                    ))}
-                  </div>
-                  <span className="text-xs text-gray-400">4.9/5 rating</span>
-                </div>
               </div>
             </div>
             <button

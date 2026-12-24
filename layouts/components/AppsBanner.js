@@ -27,8 +27,8 @@ const AppsBanner = () => (
     title="Download our app"
     badges={BADGES}
   >
-    Master the crypto universe with The Crypto Wiki - your all-in-one hub for
-    learning, investing and connecting with the visionaries reshaping finance.
+    Guides, exchange reviews, a portfolio tracker and home screen widgets in one
+    app. Free to download on iOS and Android.
   </PromoCard>
 );
 
