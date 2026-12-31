@@ -2113,6 +2113,45 @@
           "text": "Is your bitcoin exposed? Most addresses don't show the key, only a fingerprint of it, until you spend. Here's every bitcoin, per Glassnode. About four point three million sit on reused addresses, where a past spend showed the key. Nearly two million more use types that show it by design. That's thirty-one percent, all an attacker could aim at. This coin from 2009 is widely linked to Satoshi Nakamoto. Its public key has been on show ever since, and it has never moved. Developers call a fix their top priority, with proposals due by the end of January. Until then, use a new address for every payment, move savings off any address you've spent from, and keep your wallet updated. There is no quantum-safe upgrade to install today. Anyone selling one wants your seed phrase. Did AI break Bitcoin? Not shown. Did the warning name Bitcoin? No. Do some coins show their key? Yes. Can you hide yours? Yes. Nothing in this video is financial advice. So nobody has picked the lock. Is your key one of the ones on show?"
         }
       ]
+    },
+    {
+      "slug": "exchange-shutdown",
+      "id": "WFAoggxhWVQ",
+      "kind": "long",
+      "title": "What Happens to Your Crypto If an Exchange Shuts Down?",
+      "description": "In December 2026 BitMart went to liquidators, CoinEx closed and Binance set an end date for accounts in four EU countries. What each kind of closure does to the coins inside, how a 5% monthly fee takes a whole balance, and what to do the day the email comes.",
+      "uploadDate": "2026-12-31T12:13:41Z",
+      "duration": "PT2M59S",
+      "seconds": 179,
+      "poster": "/images/videos/exchange-shutdown.webp",
+      "target": {
+        "type": "posts",
+        "slug": "what-happens-if-your-exchange-closes"
+      },
+      "alsoOn": [],
+      "placement": "auto",
+      "chapters": [
+        {
+          "start": 0,
+          "title": "What if you can't withdraw?",
+          "text": "Imagine you open your exchange app. Your balance is there, but you can't withdraw it. That's where BitMart's customers stood at the end of 2026. In one December, BitMart went to liquidators, CoinEx closed for good, and Binance set an end date in four EU countries. Three closures, three very different endings, and one question decides which you get. Can the company still pay everyone?"
+        },
+        {
+          "start": 25,
+          "title": "What if the exchange can pay everyone?",
+          "text": "What if the exchange can pay everyone? Then you get dates. CoinEx gave its customers three months to take everything out. But the USDT left behind went to a custodian, and it charges five percent of the original balance, every month. Say you left a thousand dollars. The first month takes fifty. After ten months, half is gone. After twenty, there's nothing left. And how long do you have to claim it? Exactly twenty months. Small balances go faster. Emails that Binance customers shared set a minimum of ten USDC a month. On sixty dollars, three charges take half. On six thousand, half a percent."
+        },
+        {
+          "start": 68,
+          "title": "What if the money isn't there?",
+          "text": "What if the money isn't there? It can start with the same calm words. In July 2026, BitMart announced an orderly wind-down, and said withdrawals would stay available. By December, a court had put liquidators in charge, and nobody could withdraw. So how can a balance you can see be out of reach? Because your app shows a number. The company holds the coins. And when it fails, your number becomes a claim. Then you wait, while a court works out what's left. FTX, the exchange Sam Bankman-Fried ran, filed for bankruptcy in November 2022. By July 2026, John Ray, who took it over, had paid small claims a hundred and twenty percent. But a hundred and twenty percent of what? Every bitcoin was counted at its price on filing day: $16,871. Some of Mt. Gox's customers have been waiting since 2014. Their repayment deadline has moved again, to October 2027."
+        },
+        {
+          "start": 131,
+          "title": "What should you do when the email comes?",
+          "text": "What should you do when the email comes? Type the exchange's address yourself, never the link in the email. Write down every date. Save your records while you can still log in. Then send a small test, and move the rest. Already frozen? Screenshot everything, and find the liquidators' own site. BitMart's say they'll never ask for your password, your seed phrase, or any payment. So if someone wants a fee to unlock your coins, that's the scam. Leave before the date, and you keep it all. Leave it behind, and fees can eat it. Get caught in a collapse, and you wait with a claim. Nothing in this video is financial advice. So when did you last check that your withdraw button still works?"
+        }
+      ]
     }
   ],
   "_fields": {
