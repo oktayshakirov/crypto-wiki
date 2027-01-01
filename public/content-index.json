@@ -178,6 +178,13 @@
     },
     {
       "type": "crypto-ogs",
+      "slug": "larry-fink",
+      "title": "Larry Fink",
+      "url": "https://www.thecrypto.wiki/crypto-ogs/larry-fink",
+      "date": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "type": "crypto-ogs",
       "slug": "logan-paul",
       "title": "Logan Paul",
       "url": "https://www.thecrypto.wiki/crypto-ogs/logan-paul",
@@ -525,6 +532,13 @@
       "title": "Polymarket",
       "url": "https://www.thecrypto.wiki/exchanges/polymarket",
       "date": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "type": "exchanges",
+      "slug": "revolut",
+      "title": "Revolut",
+      "url": "https://www.thecrypto.wiki/exchanges/revolut",
+      "date": "2027-01-01T00:00:00.000Z"
     },
     {
       "type": "exchanges",
@@ -941,6 +955,13 @@
     },
     {
       "type": "posts",
+      "slug": "what-happens-if-your-exchange-closes",
+      "title": "What Happens If Your Exchange Closes?",
+      "url": "https://www.thecrypto.wiki/posts/what-happens-if-your-exchange-closes",
+      "date": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "type": "posts",
       "slug": "what-happens-to-crypto-when-you-die",
       "title": "What Happens to Crypto When You Die?",
       "url": "https://www.thecrypto.wiki/posts/what-happens-to-crypto-when-you-die",
@@ -1018,6 +1039,13 @@
     },
     {
       "type": "posts",
+      "slug": "what-is-dac8",
+      "title": "What Is DAC8?",
+      "url": "https://www.thecrypto.wiki/posts/what-is-dac8",
+      "date": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "type": "posts",
       "slug": "what-is-defi",
       "title": "What is DeFi (Decentralized Finance)?",
       "url": "https://www.thecrypto.wiki/posts/what-is-defi",
@@ -1092,6 +1120,13 @@
       "title": "What is Web3? The Decentralized Web of the Future",
       "url": "https://www.thecrypto.wiki/posts/what-is-web3",
       "date": "2024-09-22T00:00:00.000Z"
+    },
+    {
+      "type": "posts",
+      "slug": "what-is-xrp",
+      "title": "What Is XRP?",
+      "url": "https://www.thecrypto.wiki/posts/what-is-xrp",
+      "date": "2026-12-23T00:00:00.000Z"
     },
     {
       "type": "posts",
@@ -1197,6 +1232,13 @@
       "title": "Can AI Run on the Blockchain? Decentralized AI Explained",
       "url": "https://www.thecrypto.wiki/videos/decentralized-ai",
       "date": "2026-10-16T21:29:35.000Z"
+    },
+    {
+      "type": "videos",
+      "slug": "exchange-shutdown",
+      "title": "What Happens to Your Crypto If an Exchange Shuts Down?",
+      "url": "https://www.thecrypto.wiki/videos/exchange-shutdown",
+      "date": "2026-12-31T12:13:41.000Z"
     },
     {
       "type": "videos",
